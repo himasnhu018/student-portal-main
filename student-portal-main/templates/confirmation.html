@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ student[1].split(' ')[0]|title }} Success</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">    
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/success.css') }}">
+    
+    <link rel="shortcut icon" href="{{ url_for('static', filename='confirm.png') }}" type="image/png">
+
+    </head>
+<body>
+    <div class="confetti"></div>
+    <div class="confetti"></div>
+    <div class="confetti"></div>
+    <div class="confetti"></div>
+    <div class="confetti"></div>
+    <div class="confetti"></div>
+
+    <main class="success-container">
+        <div class="success-card">
+            <div class="success-icon"></div>
+
+            <h1 class="success-title">
+                🎉 {{ student[1].split(' ')[0]|title }} Data Updated Successfully!
+            </h1>
+
+            <p class="success-message">
+                All records are now up to date.
+            </p>
+
+            <a href="/" class="btn-back" id="backBtn">
+                Return to Search
+            </a>
+        </div>
+    </main>
+    
+    <script src="{{ url_for('static', filename='js/main.js') }}" defer></script>
+</body>
+</html>
